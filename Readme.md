@@ -1,9 +1,11 @@
+![Project Diagram](Website%20Seni%20Pujangga%20Diagram.png)
+
 Project Overview
 This is a responsive movie and TV streaming website built with HTML, CSS, and JavaScript. The architecture is static, with all logic handled client-side. The site features a multi-page layout, including movie and TV show players, a pricing page, and an "other" page for FAQs and policies.
 
 Key Files & Structure
 
-index.html: Main landing page, includes popup search for movies/TV shows.
+main.html: Main landing page, includes popup search for movies/TV shows.
 splayer-movie.html, splayer-tvshow.html: Player pages for movies and TV shows, embed external video via iframe.
 pricing.html, other.html: Static info pages.
 css: Contains style.css and movie.css for layout and theming.
@@ -40,3 +42,10 @@ In splayer-movie.html, read the query parameter and embed the correct iframe.
 
 This project are free to use for commercial purposes except for the api. 
 Developer: Wan Mohd Azizi bin Wan Hosen
+## Release Notes
+
+### Version 2.1.0
+- **Enhanced Navigation Menu**: Improved CSS for better readability, maintainability, and performance. Added custom properties, transitions, and accessibility features.
+- **Background Video**: Added looping video background to index.html with smooth playback and preloading.
+- **UI Updates**: Replaced camera icon with TV icon in navigation menu.
+- **Code Optimizations**: Refactored CSS with variables, comments, and responsive design. Fixed HTML link tags and added video attributes for better user experience.

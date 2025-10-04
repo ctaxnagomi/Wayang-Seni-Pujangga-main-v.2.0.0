@@ -7,9 +7,9 @@ Run: git clone https://github.com/<your-username>/<your-fork>.git
 Open in VS Code or Your Editor
 No build step required. All files are static HTML/CSS/JS.
 Run Locally
-Open index.html directly in your browser, or use a simple static server (e.g. npx serve . or Python's python -m http.server).
+Open main.html directly in your browser, or use a simple static server (e.g. npx serve . or Python's python -m http.server).
 Customizing the Project
-Change Branding/Logo: Replace images in the images folder and update text in index.html.
+Change Branding/Logo: Replace images in the images folder and update text in main.html.
 Add/Remove Pages: Duplicate or edit HTML files as needed. Update navigation links.
 Edit Styles: Modify style.css and movie.css for layout and colors.
 Update Popup Search Logic: Edit script.js to change TMDB API usage, popup behavior, or player integration.
